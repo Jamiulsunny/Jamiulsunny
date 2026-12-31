@@ -1,4 +1,4 @@
-<h6 align="center">𝐴𝑠𝑠𝑎𝑙𝑎𝑚𝑢 - 𝐴𝑙𝑎𝑖𝑘𝑢𝑚! 😊❤️</h6>
+<h4 align="center"><i>Assalamu Alaikum! 😊❤️</i></h4>
 
 <h1 align="center">Hi, I'm Jamiul Islam Sunny 👋</h1>
 
