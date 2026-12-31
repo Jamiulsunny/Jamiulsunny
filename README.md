@@ -1,5 +1,4 @@
-
-<h6 align="center"><i>Assalamu - Alaikum! 😊❤️</i></h6>
+<h6 align="center">𝒜𝓈𝓈𝒶𝓁𝒶𝓂𝓊 - 𝒜𝓁𝒶𝒾𝓀𝓊𝓂! 😊❤️</h6>
 <h1 align="center">Hi, I'm Jamiul Islam Sunny 👋</h1>
 
 <h3 align="center">Full Stack Web Developer | React, Next.js, Node.js, Vue</h3>
