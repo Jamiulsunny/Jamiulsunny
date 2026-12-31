@@ -1,33 +1,77 @@
-<h1 align="center">Hi 👋, I'm MD.JAMIUL ISLAM SUNNY</h1>
-<h3 align="center">A passionate frontend developer from Bangladesh</h3>
+# Hi, I'm MD. Jamiul Islam Sunny 👋
 
-- 🔭 I’m currently working on [Noor-ul-Huda](https://github.com/Jamiulsunny/Noor-ul-Huda)
+### Full-Stack Developer | Software Engineer | Tech Enthusiast
 
-- 🌱 I’m currently learning **Web-Developing**
+📍 Bogura, Bangladesh
 
-- 👯 I’m looking to collaborate on [PUB-SUPERVISE](https://github.com/Jamiulsunny/PUB-SUPERVISE)
+I am a passionate developer interested in building modern, responsive, and user-friendly web applications. I enjoy solving real-world problems, learning new technologies, and transforming ideas into meaningful digital experiences.
 
-- 🤝 I’m looking for help with [RedNav N399](https://martianmap.hax.com.bd)
+---
 
-- 👨‍💻 All of my projects are available at [https://web-doc-jamiul-portfolio-html-css-b0iyg223f-jamiulsunny.vercel.app/](https://web-doc-jamiul-portfolio-html-css-b0iyg223f-jamiulsunny.vercel.app/)
+### About Me
 
-- 💬 Ask me about **Full-Stack-Dev**
+- 💻 Focused on Full-Stack Web Development.
+- 🌱 Continuously learning and improving my software development skills.
+- 🚀 Building practical projects and exploring innovative technologies.
+- 🤝 Open to collaboration, teamwork, and new opportunities.
+- 🎯 Interested in software engineering, web technologies, and problem-solving.
+- 🎥 Also enjoy creating YouTube content.
 
-- 📫 How to reach me **jamiulsunny476@gmail.com**
+### Featured Projects
 
-- ⚡ Fun fact **I also make youtube videos**
+| Project                                                       | Description                                   |
+| ------------------------------------------------------------- | --------------------------------------------- |
+| [Noor-ul-Huda](https://github.com/Jamiulsunny/Noor-ul-Huda)   | Quranic platform and web development project. |
+| [PUB-SUPERVISE](https://github.com/Jamiulsunny/PUB-SUPERVISE) | Academic and campus management project.       |
+| [RedNav N399](https://martianmap.hax.com.bd)                  | Mars exploration and navigation concept.      |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/jamiul-islam-sunny-220648376/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/jamiul-islam-sunny-220648376/" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/jamiulislam.sunny" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/jamiulislam.sunny" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/jamiulislamsunny/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/jamiulislamsunny/" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/https://www.youtube.com/@jamiulislamsunny" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/@jamiulislamsunny" height="30" width="40" /></a>
-<a href="https://discord.gg/https://discord.com/users/1457040265822077020" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.com/users/1457040265822077020" height="30" width="40" /></a>
-</p>
+### Tech Stack & Tools
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+**Frontend Development**
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/https://www.foodpanda.com.bd/?utm_source=google&utm_medium=cpc&utm_campaign=23967445640&gad_source=1&gad_campaignid=23967445640&gbraid=0AAAAADiVv6O9THhhN7v9H61QQV8S-KpH7&gclid=CjwKCAiAl9jZBhBkEiwAyPbaHTLROQ58h_daJPrPmH8NyDPB_btG5TGCcjrjmqj26oc4IJhkOkP_XxoCNzoQAvD_BwE"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.foodpanda.com.bd/?utm_source=google&utm_medium=cpc&utm_campaign=23967445640&gad_source=1&gad_campaignid=23967445640&gbraid=0AAAAADiVv6O9THhhN7v9H61QQV8S-KpH7&gclid=CjwKCAiAl9jZBhBkEiwAyPbaHTLROQ58h_daJPrPmH8NyDPB_btG5TGCcjrjmqj26oc4IJhkOkP_XxoCNzoQAvD_BwE" /></a><a href="https://ko-fi.com/coffee "> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="coffee " /></a></p><br><br>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue)" alt="Frontend Technologies" /> \</p>
+
+**Backend Development & Databases**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis,php](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis,php)" alt="Backend Technologies" /> \</p>
+
+**Programming Languages**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java](https://skillicons.dev/icons?i=c,cpp,python,java)" alt="Programming Languages" /> \</p>
+
+**Development Tools & Design**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,blender,arduino](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,blender,arduino)" alt="Development Tools" /> \</p>
+
+---
+
+### GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Jamiulsunny&show_icons=true&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Jamiulsunny\&show_icons=true\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Jamiulsunny&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Jamiulsunny\&layout=compact\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Jamiulsunny&hide_border=true](https://streak-stats.demolab.com?user=Jamiulsunny\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+---
+
+### Connect With Me
+
+\<p>   \<a href="[https://www.linkedin.com/in/jamiul-islam-sunny-220648376/](https://www.linkedin.com/in/jamiul-islam-sunny-220648376/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://www.facebook.com/jamiulislam.sunny](https://www.facebook.com/jamiulislam.sunny)">     \<img src="[https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-Connect-1877F2?style=flat-square\&logo=facebook\&logoColor=white)" alt="Facebook" />   \</a>   \<a href="[https://www.instagram.com/jamiulislamsunny/](https://www.instagram.com/jamiulislamsunny/)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square\&logo=instagram\&logoColor=white)" alt="Instagram" />   \</a>   \<a href="[https://www.youtube.com/@jamiulislamsunny](https://www.youtube.com/@jamiulislamsunny)">     \<img src="[https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square\&logo=youtube\&logoColor=white)" alt="YouTube" />   \</a>   \<a href="[https://discord.com/users/1457040265822077020](https://discord.com/users/1457040265822077020)">     \<img src="[https://img.shields.io/badge/Discord-Connect-5865F2?style=flat-square&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Connect-5865F2?style=flat-square\&logo=discord\&logoColor=white)" alt="Discord" />   \</a> \</p>
+
+📧 **Email:** [jamiulsunny476@gmail.com](mailto\:jamiulsunny476@gmail.com)
+
+🌐 **Portfolio:** [Visit My Portfolio](https://web-doc-jamiul-portfolio-html-css-b0iyg223f-jamiulsunny.vercel.app/)
+
+---
+
+\<p align="center">
+&#x20; \<i>Building • Learning • Innovating\</i>
+\</p>
+
+\<p align="center">
+&#x20; Thanks for visiting my profile! ⭐
+\</p>
+---
+
+\<p align="center">   \<i>Building • Learning • Innovating\</i> \</p>
+
+\<p align="center">   \<b>Thank you for visiting my GitHub profile!\</b> 👋   \<br/>   \<sub>I appreciate your time. Feel free to explore my repositories and connect with me.\</sub>   \<br/>\<br/>   ⭐ \<b>Have a great day!\</b> \</p>
