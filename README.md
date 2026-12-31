@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Jamiul Islam Sunny</h1>
+<h1 align="center">Hi, I'm Jamiul Islam Sunny 👋</h1>
 
 <h3 align="center">Full Stack Web Developer | React, Next.js, Node.js, Vue</h3>
 
@@ -12,12 +12,45 @@
 
 ### 🚀 Featured Projects
 
-\<table>   \<tr>     \<td width="33%" valign="top">       \<h3 align="center">Noor-ul-Huda\</h3>       \<p align="center">         A Quranic platform designed to provide a meaningful digital Quran experience.       \</p>       \<p align="center">         \<a href="[https://noor-ul-huda-65tu-bh3pvu8ly-jamiulsunny.vercel.app/](https://noor-ul-huda-65tu-bh3pvu8ly-jamiulsunny.vercel.app/)">           \<img src="[https://img.shields.io/badge/Live_Demo-Visit_Project-000000?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Live_Demo-Visit_Project-000000?style=flat-square\&logo=vercel\&logoColor=white)" alt="Noor-ul-Huda Live Demo"/>         \</a>       \</p>     \</td>     \<td width="33%" valign="top">       \<h3 align="center">PUB-SUPERVISE\</h3>       \<p align="center">         An academic and campus management project developed for a hackathon.       \</p>       \<p align="center">         \<a href="[https://github.com/Jamiulsunny/PUB-SUPERVISE](https://github.com/Jamiulsunny/PUB-SUPERVISE)">           \<img src="[https://img.shields.io/badge/GitHub-View_Repository-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-View_Repository-181717?style=flat-square\&logo=github\&logoColor=white)" alt="PUB-SUPERVISE Repository"/>         \</a>       \</p>     \</td>     \<td width="33%" valign="top">       \<h3 align="center">RedNav N399\</h3>       \<p align="center">         A Mars exploration and navigation concept developed for the NASA Space Apps Challenge.       \</p>       \<p align="center">         \<a href="[https://martianmap.hax.com.bd/?marswalk=false](https://martianmap.hax.com.bd/?marswalk=false)">           \<img src="[https://img.shields.io/badge/Live_Demo-Explore_Project-000000?style=flat-square&logo=vercel&logoColor=white](https://img.shields.io/badge/Live_Demo-Explore_Project-000000?style=flat-square\&logo=vercel\&logoColor=white)" alt="RedNav N399 Live Demo"/>         \</a>       \</p>     \</td>   \</tr> \</table>
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">Noor-ul-Huda</h3>
+      <p align="center">
+        A Quranic platform designed to provide a meaningful digital Quran experience.
+      </p>
+      <p align="center">
+        <a href="https://noor-ul-huda-65tu-bh3pvu8ly-jamiulsunny.vercel.app/">
+          <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-000000?style=flat-square&logo=vercel&logoColor=white" alt="Noor-ul-Huda Live Demo"/>
+        </a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">PUB-SUPERVISE</h3>
+      <p align="center">
+        An academic and campus management project developed for a hackathon.
+      </p>
+      <p align="center">
+        <a href="https://github.com/Jamiulsunny/PUB-SUPERVISE">
+          <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=flat-square&logo=github&logoColor=white" alt="PUB-SUPERVISE Repository"/>
+        </a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">RedNav N399</h3>
+      <p align="center">
+        A Mars exploration and navigation concept developed for the NASA Space Apps Challenge.
+      </p>
+      <p align="center">
+        <a href="https://martianmap.hax.com.bd/?marswalk=false">
+          <img src="https://img.shields.io/badge/Live_Demo-Explore_Project-000000?style=flat-square&logo=vercel&logoColor=white" alt="RedNav N399 Live Demo"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
-
-
-
 
 ### 🛠️ Tech Stack
 
@@ -84,5 +117,9 @@
 <br>
 
 <p align="center">
-  Thanks for visiting!
+  <i>Building • Learning • Innovating</i>
+</p>
+
+<p align="center">
+  Thanks for visiting! ⭐
 </p>
