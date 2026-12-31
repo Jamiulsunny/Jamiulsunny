@@ -2,9 +2,6 @@
 
 <h1 align="center">Hi, I'm Jamiul Islam Sunny 👋</h1>
 
-
-
-
 <h3 align="center">Full Stack Web Developer | React, Next.js, Node.js, Vue</h3>
 
 <p align="center">
