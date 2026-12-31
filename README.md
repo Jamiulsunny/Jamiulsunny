@@ -10,6 +10,13 @@
 
 ---
 
+
+Featured Projects
+Project	Description
+Noor-ul-Huda	Quranic platform and web development project.
+PUB-SUPERVISE	Academic and campus management project.
+RedNav N399	Mars exploration and navigation concept.
+
 ### 🛠️ Tech Stack
 
 <p align="center">
